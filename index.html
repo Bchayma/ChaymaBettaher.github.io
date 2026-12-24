@@ -597,6 +597,62 @@ button { font: inherit; color: inherit; }
 
         <details class="project" open>
           <summary>
+            <span class="p-title">Purchase request management</span>
+            <span class="p-area" data-g="none">Business apps</span>
+            <span class="p-line">Purchase requests from creation to goods receipt, on top of an ERP.</span>
+            <span class="p-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="p-body">
+            <p>An individual ERP project. Employees submit requests, managers approve or reject them, and the purchasing officer turns them into supplier orders that update stock. A Power Apps interface talks to Microsoft Dynamics NAV 2018 through OData, and Power Automate handles approvals and notifications.</p>
+            <ul class="tags"><li>Dynamics NAV 2018</li><li>Power Apps</li><li>Power Automate</li><li>OData</li></ul>
+            <p><a href="https://github.com/ERP-IGL5/bettaher-chayma-gestion-achats" target="_blank" rel="noopener">View the code on GitHub</a></p>
+          </div>
+        </details>
+
+        <details class="project">
+          <summary>
+            <span class="p-title">Tunisian Arabic speech recognition and translation</span>
+            <span class="p-area" data-g="ml">Speech and NLP</span>
+            <span class="p-line">Turns Tunisian speech into text and English translations.</span>
+            <span class="p-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="p-body">
+            <p>A team project of five on the TEDxTN corpus, where I handled data and preprocessing. It adapts Whisper for speech recognition and translation, and compares direct translation with a cascade that uses NLLB-200. Results are measured with WER, CER, BLEU and chrF.</p>
+            <ul class="tags"><li>Python</li><li>Whisper</li><li>NLLB-200</li><li>Hugging Face</li></ul>
+            <p><a href="https://github.com/Bchayma/tedxtn-project" target="_blank" rel="noopener">View the code on GitHub</a></p>
+          </div>
+        </details>
+
+        <details class="project">
+          <summary>
+            <span class="p-title">Student residence microservices</span>
+            <span class="p-area" data-g="cloud">Microservices</span>
+            <span class="p-line">A Spring Cloud system with resilience, monitoring and a CI pipeline.</span>
+            <span class="p-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="p-body">
+            <p>Residences, rooms and reservations are split into separate services behind an API gateway, with service discovery, central configuration and CQRS for reservations. Resilience4j covers failures, Prometheus, Grafana and Zipkin cover observability, and Jenkins runs tests, SonarQube analysis and Nexus publishing.</p>
+            <ul class="tags"><li>Spring Cloud</li><li>Angular</li><li>Axon</li><li>Resilience4j</li><li>Docker</li><li>Jenkins</li><li>SonarQube</li><li>Prometheus</li><li>Grafana</li></ul>
+            <p><a href="https://github.com/Bchayma/projet-microservices" target="_blank" rel="noopener">View the code on GitHub</a></p>
+          </div>
+        </details>
+
+        <details class="project">
+          <summary>
+            <span class="p-title">Three-tier to-do app on AWS</span>
+            <span class="p-area" data-g="cloud">Cloud</span>
+            <span class="p-line">A task manager deployed across two availability zones.</span>
+            <span class="p-icon" aria-hidden="true"></span>
+          </summary>
+          <div class="p-body">
+            <p>A cloud project built with Hiba Chaari: a React interface, a Node API and a MySQL database on AWS, with a load balancer, auto scaling, a Multi-AZ RDS instance and monitoring, then moved to containers on ECS. The repository holds an interactive map of the architecture, in French.</p>
+            <ul class="tags"><li>AWS</li><li>VPC</li><li>RDS</li><li>ECS</li><li>Docker</li><li>CloudWatch</li><li>React</li><li>Node.js</li></ul>
+            <p><a href="https://github.com/Bchayma/todo-aws-architecture" target="_blank" rel="noopener">View the code on GitHub</a></p>
+          </div>
+        </details>
+
+        <details class="project">
+          <summary>
             <span class="p-title">Clinic management platform</span>
             <span class="p-area" data-g="web">Full-stack</span>
             <span class="p-line">One app for patients, doctors, pharmacies and administrators.</span>
@@ -605,7 +661,7 @@ button { font: inherit; color: inherit; }
           <div class="p-body">
             <p>A monorepo with a Next.js frontend and a NestJS API on MongoDB. Six kinds of users (admin, internal and external doctors, patients, central and partner pharmacies) each see their own part of the app through JWT authentication and role-based access control. Dashboards cover patients, prescriptions, appointments, medications and stock.</p>
             <ul class="tags"><li>Next.js</li><li>NestJS</li><li>MongoDB</li><li>Mongoose</li><li>JWT</li><li>Docker</li><li>TypeScript</li></ul>
-            <p><a href="https://github.com/Bchayma" target="_blank" rel="noopener">See my repositories on GitHub</a></p>
+            <p><a href="https://github.com/Bchayma/clinic" target="_blank" rel="noopener">View the code on GitHub</a></p>
           </div>
         </details>
 
@@ -619,7 +675,7 @@ button { font: inherit; color: inherit; }
           <div class="p-body">
             <p>A FastAPI backend runs five specialized AI agents and works with several LLM providers. A React and Vite interface sits on top, and the whole stack deploys with Docker and Nginx.</p>
             <ul class="tags"><li>FastAPI</li><li>React</li><li>Vite</li><li>Docker</li><li>Nginx</li></ul>
-            <p><a href="https://github.com/Bchayma" target="_blank" rel="noopener">See my repositories on GitHub</a></p>
+            <p><a href="https://github.com/Bchayma/AI-Agent-Platform" target="_blank" rel="noopener">View the code on GitHub</a></p>
           </div>
         </details>
 
@@ -633,7 +689,6 @@ button { font: inherit; color: inherit; }
           <div class="p-body">
             <p>A computer vision study that compares SVM and Random Forest with the EfficientNetB0 and MobileNetV2 deep learning models. The project reached 98.0% accuracy on PlantVillage.</p>
             <ul class="tags"><li>Python</li><li>SVM</li><li>Random Forest</li><li>EfficientNetB0</li><li>MobileNetV2</li></ul>
-            <p><a href="https://github.com/Bchayma" target="_blank" rel="noopener">See my repositories on GitHub</a></p>
           </div>
         </details>
 
@@ -647,7 +702,6 @@ button { font: inherit; color: inherit; }
           <div class="p-body">
             <p>The autoencoder is trained on normal data only, so anything it reconstructs poorly is flagged as an anomaly. Models were implemented in PyTorch and tuned with Optuna.</p>
             <ul class="tags"><li>Python</li><li>PyTorch</li><li>Scikit-learn</li><li>Optuna</li><li>NumPy</li><li>Matplotlib</li></ul>
-            <p><a href="https://github.com/Bchayma" target="_blank" rel="noopener">See my repositories on GitHub</a></p>
           </div>
         </details>
 
@@ -661,7 +715,6 @@ button { font: inherit; color: inherit; }
           <div class="p-body">
             <p>A Next.js site built from a medical template and turned into a working clinic website: dynamic pages, functioning forms and a clean production build.</p>
             <ul class="tags"><li>Next.js</li></ul>
-            <p><a href="https://github.com/Bchayma" target="_blank" rel="noopener">See my repositories on GitHub</a></p>
           </div>
         </details>
 
@@ -675,7 +728,6 @@ button { font: inherit; color: inherit; }
           <div class="p-body">
             <p>An Angular frontend on a Spring Boot API with PostgreSQL. The backend uses dependency injection, transaction management and a layered architecture with Spring.</p>
             <ul class="tags"><li>Angular</li><li>Spring Boot</li><li>Spring Data JPA</li><li>Hibernate</li><li>PostgreSQL</li><li>Maven</li><li>REST API</li></ul>
-            <p><a href="https://github.com/Bchayma" target="_blank" rel="noopener">See my repositories on GitHub</a></p>
           </div>
         </details>
 
@@ -689,7 +741,6 @@ button { font: inherit; color: inherit; }
           <div class="p-body">
             <p>A blockchain platform for skill certification. Solidity smart contracts follow the ERC-721 standard, and digital certificates are managed securely through MetaMask on an EVM blockchain.</p>
             <ul class="tags"><li>Solidity</li><li>React</li><li>MetaMask</li><li>Ethereum</li><li>ERC-721</li><li>Remix</li><li>Foundry</li></ul>
-            <p><a href="https://github.com/Bchayma" target="_blank" rel="noopener">See my repositories on GitHub</a></p>
           </div>
         </details>
 
@@ -703,7 +754,6 @@ button { font: inherit; color: inherit; }
           <div class="p-body">
             <p>Flutter mobile app with user authentication, movie data from the MovieDB API, and Firebase storage. It includes user management and movie administration.</p>
             <ul class="tags"><li>Flutter</li><li>Dart</li><li>Firebase</li><li>Firestore</li><li>REST API</li><li>MovieDB API</li></ul>
-            <p><a href="https://github.com/Bchayma" target="_blank" rel="noopener">See my repositories on GitHub</a></p>
           </div>
         </details>
 
@@ -718,15 +768,15 @@ button { font: inherit; color: inherit; }
       <dl class="skill-list">
         <div class="skill-row" data-g="web">
           <dt>Web and mobile</dt>
-          <dd><ul class="tags"><li>Angular</li><li>React</li><li>Next.js</li><li>NestJS</li><li>Spring Boot</li><li>Node.js</li><li>Express</li><li>Symfony</li><li>Flutter</li><li>REST APIs</li><li>GraphQL</li><li>WordPress</li></ul></dd>
+          <dd><ul class="tags"><li>Angular</li><li>React</li><li>Next.js</li><li>NestJS</li><li>Spring Boot</li><li>Spring Cloud</li><li>Node.js</li><li>Express</li><li>Symfony</li><li>Flutter</li><li>REST APIs</li><li>GraphQL</li><li>WordPress</li></ul></dd>
         </div>
         <div class="skill-row" data-g="cloud">
           <dt>Cloud and DevOps</dt>
-          <dd><ul class="tags"><li>Docker</li><li>Kubernetes</li><li>Jenkins</li><li>GitHub Actions</li><li>Istio</li><li>Nexus</li><li>AWS</li></ul></dd>
+          <dd><ul class="tags"><li>Docker</li><li>Kubernetes</li><li>Jenkins</li><li>GitHub Actions</li><li>Istio</li><li>Nexus</li><li>AWS</li><li>Terraform</li><li>SonarQube</li><li>Prometheus</li><li>Grafana</li></ul></dd>
         </div>
         <div class="skill-row" data-g="ml">
           <dt>Machine learning</dt>
-          <dd><ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li><li>NLP</li><li>Deep learning</li></ul></dd>
+          <dd><ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Scikit-learn</li><li>Pandas</li><li>NumPy</li><li>NLP</li><li>Speech recognition</li><li>Deep learning</li></ul></dd>
         </div>
         <div class="skill-row" data-g="sec">
           <dt>Security</dt>
@@ -746,7 +796,7 @@ button { font: inherit; color: inherit; }
         </div>
         <div class="skill-row">
           <dt>Tools and methods</dt>
-          <dd><ul class="tags"><li>Git</li><li>GitHub</li><li>Postman</li><li>Maven</li><li>Scrum</li><li>Agile</li></ul></dd>
+          <dd><ul class="tags"><li>Power Apps</li><li>Power Automate</li><li>Dynamics NAV</li><li>Git</li><li>GitHub</li><li>Postman</li><li>Maven</li><li>Scrum</li><li>Agile</li></ul></dd>
         </div>
         <div class="skill-row">
           <dt>Mathematics and algorithms</dt>
